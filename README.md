@@ -42,7 +42,7 @@ A RAG app for PDFs and EPUBs that answers with citations or says "I don't know,"
 
 ### Clinical Deterioration Early Warning Platform (in progress)
 
-A Spring Boot and PostgreSQL platform over a synthetic hospital of 1,113 Synthea patients and 1.08M records, with 77 REST endpoints across 13 controllers, read-only FHIR output for 7 resource types (LOINC and SNOMED CT codes), JWT login and token validation, and 102 Mockito unit tests. The risk models are next. The repository is private. [Case study →](https://mariahwaslie.github.io/clinical-risk.html)
+A Spring Boot and PostgreSQL platform over a synthetic hospital of 1,113 Synthea patients and 1.08M records, with 77 REST endpoints across 13 controllers, read-only FHIR output for 7 resource types (LOINC and SNOMED CT codes), JWT login and token validation, and 102 Mockito unit tests. The risk models are next. [Code](https://github.com/mariahwaslie/clinical-risk-platform) · [Case study →](https://mariahwaslie.github.io/clinical-risk.html)
 
 ### [Deep Q-Network CPU Scheduler](https://github.com/mariahwaslie/mlfq)
 
