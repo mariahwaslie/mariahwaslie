@@ -68,7 +68,7 @@ K-Medoids and gradient descent written in NumPy, plus six machine learning assig
 
 **Machine learning:** Python, PyTorch, TensorFlow/Keras, scikit-learn, XGBoost, LightGBM, CatBoost, SHAP, Optuna, Hugging Face Sentence Transformers, LangChain, RAG, NumPy, pandas
 
-**Backend:** Java (Spring Boot), Django, FastAPI, Redis, WebSockets, REST APIs, Pydantic
+**Backend:** Java (Spring Boot), Django, Flask, FastAPI, Redis, WebSockets, REST APIs, Pydantic
 
 **Cloud and infrastructure:** AWS (Lambda, S3, CDK, Transcribe, Bedrock), Vercel, Docker, GitHub Actions, Git
 
