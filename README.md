@@ -8,12 +8,10 @@ Available now. Open to data science, ML/AI engineering, software engineering and
 
 ## Start here
 
-| | |
-|---|---|
-| **Portfolio** | [mariahwaslie.github.io](https://mariahwaslie.github.io/): case studies with live demos, grouped by role |
-| **Production ML** | [Three models in production at a credit union](https://mariahwaslie.github.io/royal-credit-union.html) |
-| **Try a model** | [The 1.27M-loan default model, with sliders](https://mariahwaslie.github.io/loan-default.html) |
-| **Honest experiments** | [When my ML lost to the operating system](https://mariahwaslie.github.io/ml-vs-os.html) |
+- **Portfolio:** [mariahwaslie.github.io](https://mariahwaslie.github.io/), case studies with live demos, grouped by role
+- **Production ML:** [Three models in production at a credit union](https://mariahwaslie.github.io/royal-credit-union.html)
+- **Try a model:** [The 1.27M-loan default model, with sliders](https://mariahwaslie.github.io/loan-default.html)
+- **Honest experiments:** [When my ML lost to the operating system](https://mariahwaslie.github.io/ml-vs-os.html)
 
 ## Experience
 
